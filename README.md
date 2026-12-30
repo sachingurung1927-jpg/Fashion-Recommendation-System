@@ -1,7 +1,7 @@
 # Fashion-Recommendation-System
 Fashion Recommendation System for E-commerce website.
 
-The chosen data set is the H&M Personalised Fashion Recommendations (H&M Group, 2022)data set that was put out by H&M Group for a competition. This can be found here via a copy in Microsoft’s Hugging Face Repo where the actual data files are in the data/raw folder (Microsoft, n.d.).
+The chosen data set is the H&M Personalised Fashion Recommendations data set that was put out by H&M Group for a competition. This can be found here via a copy in Microsoft’s Hugging Face Repo where the actual data files are in the data/raw.
 
 Link: https://huggingface.co/datasets/microsoft/hnm-search-data/tree/main/data/raw
 
